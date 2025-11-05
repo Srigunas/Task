@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "179629828000",
+    "project_id": "group-nest",
+    "storage_bucket": "group-nest.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:179629828000:android:8a75380321152e83d566c5",
+        "android_client_info": {
+          "package_name": "com.example.groupnest"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "179629828000-tog2nr907gtrkjmlgp0hengciib6t9io.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.groupnest",
+            "certificate_hash": "0b62ff6f8b43d0ba5264985cdb3cbf013fcda095"
+          }
+        },
+        {
+          "client_id": "179629828000-3gr0r9c64tmsj6d754pk63n23f7s25bg.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAS8Q-i-sm8sOIh-tVKqnbnCkAeKXNiiV8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "179629828000-3gr0r9c64tmsj6d754pk63n23f7s25bg.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "179629828000-sqnrnkdq42et3akh510ou22pviv13cgc.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.groupnest"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:179629828000:android:7c468bb5cea7c73bd566c5",
+        "android_client_info": {
+          "package_name": "com.example.task"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "179629828000-3gr0r9c64tmsj6d754pk63n23f7s25bg.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAS8Q-i-sm8sOIh-tVKqnbnCkAeKXNiiV8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "179629828000-3gr0r9c64tmsj6d754pk63n23f7s25bg.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "179629828000-sqnrnkdq42et3akh510ou22pviv13cgc.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.groupnest"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
